@@ -70,7 +70,7 @@
 
   /* Dimensions */
   --wcd-sidebar-width: 230px;
-  --wcd-header-height: 50px;
+  --wcd-header-height: 52px;
 
   /* Radii */
   --wcd-radius-sm: 6px;
@@ -135,7 +135,9 @@ html, body {
   background: var(--wcd-bg-page);
 }
 
-/* --- Header --- */
+/* --- Header (exact copy of labor-react) --- */
+.labor-header,
+.tdd-header,
 .dah-header {
   height: var(--wcd-header-height);
   background: var(--wcd-bg-header);
@@ -143,86 +145,59 @@ html, body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 16px;
+  padding: 0 20px;
   flex-shrink: 0;
   box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
-  z-index: 30;
 }
 
+.labor-header__left,
+.tdd-header__left,
 .dah-header__left {
   display: flex;
   align-items: center;
   gap: 10px;
 }
 
-.dah-header__logo {
-  height: 36px;
-  width: auto;
-  object-fit: contain;
-  border-radius: 4px;
-}
-
+.labor-header__title-block,
+.tdd-header__title-block,
 .dah-header__title-block {
   text-align: center;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
 }
 
+.labor-header__title,
+.tdd-header__title,
 .dah-header__title {
   font-family: var(--wcd-font-display);
-  font-size: 0.90rem;
+  font-size: 0.95rem;
   font-weight: 800;
   color: #0f172a;
   letter-spacing: 0.01em;
-  line-height: 1.15;
+  line-height: 1.2;
 }
 
+.labor-header__subtitle,
+.tdd-header__subtitle,
 .dah-header__subtitle {
   font-family: var(--wcd-font-display);
-  font-size: 0.82rem;
+  font-size: 0.90rem;
   font-weight: 700;
-  color: #0369a1;
-  line-height: 1.15;
+  color: #0f172a;
 }
 
+.labor-header__page-subtitle,
+.tdd-header__page-subtitle,
 .dah-header__page-subtitle {
-  font-size: 0.64rem;
-  font-weight: 600;
+  font-size: 0.68rem;
+  font-weight: 500;
   color: var(--wcd-text-muted);
-  letter-spacing: 0.02em;
 }
 
+.labor-header__profile,
+.tdd-header__profile,
 .dah-header__profile {
   display: flex;
   align-items: center;
   gap: 8px;
-}
-
-.dah-header__cm-photo {
-  height: 38px;
-  width: auto;
-  border-radius: 4px;
-  object-fit: contain;
-}
-
-.dah-header__cm-text {
-  display: flex;
-  flex-direction: column;
-  text-align: right;
-}
-
-.dah-header__cm-name {
-  font-size: 0.70rem;
-  font-weight: 700;
-  color: #0f172a;
-  line-height: 1.15;
-}
-
-.dah-header__cm-role {
-  font-size: 0.58rem;
-  font-weight: 500;
-  color: var(--wcd-text-muted);
 }
 
 /* --- Sidebar Sections (exact copy of labor-react) --- */

@@ -1,49 +1,37 @@
 import React from 'react';
 
 /**
- * DAH Dashboard Header
- * Matches WCD Header structure & styling
+ * Header — Light Theme
+ * Exact same structure as labor-react Header
  */
 export default function Header() {
   return (
-    <header className="dah-header">
-      {/* Left: Gujarat map logo + GRIT logo */}
-      <div className="dah-header__left">
+    <header className="tdd-header labor-header dah-header">
+      {/* Left — Map icon & GRIT Badge */}
+      <div className="tdd-header__left labor-header__left dah-header__left">
         <img
-          src="/gujarat_map.png"
+          src="/indiamap.png"
           alt="Gujarat Map"
-          className="dah-header__logo"
-        />
-        <img
-          src="/gritlogo.jpg"
-          alt="GRIT Logo"
-          className="dah-header__logo"
+          style={{ height: 50, width: 'auto', borderRadius: 4, objectFit: 'contain' }}
         />
       </div>
 
-      {/* Center: 3-line title block */}
-      <div className="dah-header__title-block">
-        <div className="dah-header__title">
-          Gujarat Rajya Institution For Transformation
+      {/* Center — Titles */}
+      <div className="tdd-header__title-block labor-header__title-block dah-header__title-block">
+        <div className="tdd-header__title labor-header__title dah-header__title">
+          Viksit  Rajya  Institution  For  Transformation
         </div>
-        <div className="dah-header__subtitle">
-          Animal Husbandry, Fisheries &amp; Co-Operatives
-        </div>
-        <div className="dah-header__page-subtitle">
-          Viksit Gujarat Vision @2047
+        <div className="tdd-header__subtitle labor-header__subtitle dah-header__subtitle">
+          Animal Husbandry, Fisheries and Co-Operatives Department
         </div>
       </div>
 
-      {/* Right: CM Photo Block */}
-      <div className="dah-header__profile">
-        <div className="dah-header__cm-text">
-          <span className="dah-header__cm-name">Shri Bhupendra Patel</span>
-          <span className="dah-header__cm-role">Hon'ble Chief Minister, Gujarat</span>
-        </div>
+      {/* Right — Profile badge */}
+      <div className="tdd-header__profile labor-header__profile dah-header__profile">
         <img
-          src="/cm_photo.png"
-          alt="Hon'ble Chief Minister"
-          className="dah-header__cm-photo"
+          src="/vikistrajyalogo.png"
+          alt="Profile"
+          style={{ height: 50, width: 'auto', borderRadius: 4, objectFit: 'contain' }}
         />
       </div>
     </header>

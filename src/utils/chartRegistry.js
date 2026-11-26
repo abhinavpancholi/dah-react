@@ -20,7 +20,7 @@ export const SIDEBAR_COUNTERS = {
 };
 
 export const NAV_ITEMS = [
-  { label: "Summary", to: "/summary" },
+  // { label: "Summary", to: "/summary" },
   { label: "Overview", to: "/" },
   { label: "Animal Husbandry", to: "/animal-husbandry" },
   { label: "Fisheries 1", to: "/fisheries-1" },
